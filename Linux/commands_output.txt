@@ -1,0 +1,91 @@
+===== HOME DIRECTORY =====
+total 104
+drwxr-x---+ 29 kartikjha  staff    928  2 Dec 11:15 .
+drwxr-xr-x   5 root       admin    160 12 Nov 21:07 ..
+-r--------   1 kartikjha  staff      7 30 Sep 22:53 .CFUserTextEncoding
+drwx------@ 14 kartikjha  staff    448 26 Nov 12:37 .claude
+-rw-------@  1 kartikjha  staff   1591 24 Nov 20:44 .claude.json
+-rw-------@  1 kartikjha  staff   1208 24 Nov 20:44 .claude.json.backup
+drwx------@  3 kartikjha  staff     96 24 Nov 20:56 .config
+drwx------@ 10 kartikjha  staff    320  1 Dec 13:20 .copilot
+-rw-r--r--@  1 kartikjha  staff  16388 25 Nov 23:33 .DS_Store
+-rw-r--r--   1 kartikjha  staff    217 21 Nov 14:57 .gitconfig
+-rw-------   1 kartikjha  staff     20 21 Nov 17:38 .lesshst
+drwxr-xr-x@  6 kartikjha  staff    192 24 Nov 20:10 .npm
+drwx------+ 17 kartikjha  staff    544  1 Dec 13:14 .Trash
+drwxr-xr-x@  6 kartikjha  staff    192 18 Oct 12:01 .vscode
+drwxr-xr-x@  3 kartikjha  staff     96  1 Oct 12:11 .vscode-shared
+-rw-------@  1 kartikjha  staff  11782  1 Dec 13:43 .zsh_history
+drwx------  26 kartikjha  staff    832  2 Dec 11:15 .zsh_sessions
+drwx------@  5 kartikjha  staff    160 18 Oct 10:02 Applications
+drwx------+  6 kartikjha  staff    192  2 Dec 11:22 Desktop
+drwxr-xr-x  10 kartikjha  staff    320  2 Dec 11:20 DeveloperPortfolio
+drwx------+ 14 kartikjha  staff    448  2 Dec 10:51 Documents
+drwx------+ 10 kartikjha  staff    320  2 Dec 10:51 Downloads
+drwx------@ 76 kartikjha  staff   2432 14 Oct 18:12 Library
+drwx------   5 kartikjha  staff    160 29 Oct 11:39 Movies
+drwx------+  4 kartikjha  staff    128  1 Oct 08:11 Music
+drwx------+  6 kartikjha  staff    192  7 Nov 18:27 Pictures
+drwxr-xr-x@  3 kartikjha  staff     96 21 Nov 18:39 Postman
+drwxr-xr-x+  4 kartikjha  staff    128 30 Sep 22:53 Public
+-rw-r--r--@  1 kartikjha  staff      0 25 Nov 23:33 pythonproject
+===== RUNNING PROCESSES =====
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+root               389   7.3  0.1 488844560  12368   ??  Ss   15Nov26   6:19.82 /usr/libexec/opendirectoryd
+_windowserver      420   3.5  0.7 490085040 122384   ??  Ss   15Nov26 428:13.87 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+_coreaudiod        561   2.4  0.3 488820256  45440   ??  Ss   15Nov26 113:54.54 /usr/sbin/coreaudiod
+root               489   1.6  0.4 488961568  71712   ??  Ss   15Nov26  91:07.81 /usr/libexec/airportd
+_driverkit         609   1.2  0.3 488915360  45952   ??  Ss   15Nov26  53:31.67 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha com.apple.driver.AppleCentauriAlpha 0x100001113 com.apple.driver.AppleCentauriAlpha
+kartikjha        56076   1.1  2.0 540227664 343376   ??  S    11:14AM   0:38.53 /Applications/Spotify.app/Contents/MacOS/Spotify
+root               388   0.6  0.1 488877152  14528   ??  Ss   15Nov26   0:02.68 /usr/libexec/xprotectd
+kartikjha        56087   0.6  2.9 2002882256 478592   ??  S    11:14AM   0:49.56 /Applications/Spotify.app/Contents/Frameworks/Spotify Helper (Renderer).app/Contents/MacOS/Spotify Helper (Renderer) --type=renderer --user-data-dir=/Users/kartikjha/Library/Caches/com.spotify.client --log-severity=disable --user-agent-product=Chrome/156.0.8078.80 Spotify/1.3.10.2586 --autoplay-policy=no-user-gesture-required --enable-blink-features=DocumentPictureInPictureCefOptions --lang=en --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=7 --launch-time-ticks=224947024755 --shared-files --metrics-shmem-handle=1752395122,r,4066678749090136321,14094760877681896159,1572864 --field-trial-handle=1718379636,r,1446735052924822650,1163693190180313870,262144 --disable-features=AutofillActorMode,BackForwardCache,FullscreenBubbleShowOrigin,GatherProcessRequirementMetrics,GlicActorUi,KillOnInvalidNavigationHeaders,LensOverlay,MacAppCodeSignClone,PartitionAllocDanglingPtr,PartitionAllocUnretainedDanglingPtr,StorageNotificationService --variations-seed-version --pseudonymization-salt-handle=1935764596,r,9940059795628876108,17845220165365568049,4 --trace-process-track-uuid=3190708992871164437 --seatbelt-client=152
+_driverkit         611   0.5  0.0 488728864   7248   ??  Ss   15Nov26   2:40.45 /System/Library/DriverExtensions/AppleCentauriBeta.dext/AppleCentauriBeta com.apple.driver.AppleCentauriBeta 0x100001115 com.apple.driver.AppleCentauriBeta
+===== DISK USAGE =====
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    13Gi   348Gi     4%    487k  3.6G    0%   /
+devfs            205Ki   205Ki     0Bi   100%     710     0  100%   /dev
+/dev/disk3s6     460Gi   1.0Gi   348Gi     1%       1  3.6G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi   9.5Gi   348Gi     3%    1.1k  3.6G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi    29Mi   348Gi     1%      87  3.6G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   526Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   526Mi     2%      46  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   6.8Mi   526Mi     2%     873  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi    87Gi   348Gi    20%    429k  3.6G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk3s3     460Gi   1.9Gi   348Gi     1%      78  3.6G    0%   /Volumes/Recovery
+/dev/disk5s1     388Mi   310Mi    76Mi    81%     779  774k    0%   /Volumes/FreeLLMAPI 0.16.42-arm64
+===== MEMORY INFORMATION =====
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    33082.
+Pages active:                                 346840.
+Pages inactive:                               345667.
+Pages speculative:                              1376.
+Pages throttled:                                   0.
+Pages wired down:                             156827.
+Pages purgeable:                               12140.
+"Translation faults":                      517906686.
+Pages copy-on-write:                        10139989.
+Pages zero filled:                         607228412.
+Pages reactivated:                          37884216.
+Pages purged:                                8844492.
+File-backed pages:                            259692.
+Anonymous pages:                              434191.
+Pages stored in compressor:                   303153.
+Pages occupied by compressor:                 125210.
+Decompressions:                             18883188.
+Compressions:                               25723945.
+Pageins:                                    23071951.
+Pageouts:                                       9403.
+Swapins:                                           0.
+Swapouts:                                         20.
+Pages tagged:                                 135924.
+Pages tagged resident:                        102671.
+Pages tagged compressed:                       33253.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 5548.
+Pages tag-storage free:                          222.
+Pages tag-storage non-tag pageable:            26790.
+Pages tag-storage non-tag wired:                  82.
+Bytes of compressed tags:                    5230592.
+Tagged compressions:                         2093600.
+Tagged decompressions:                       1854817.
