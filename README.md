@@ -12,4 +12,4 @@ My Beginner Developer Ecosystem Portfolio, created as part of my BTech CSE Cyber
 ## Profiles
 
 - GitHub: https://github.com/Er-kartikxbuilds
-- LinkedIn: Add your LinkedIn profile URL
+- LinkedIn: https://www.linkedin.com/in/kartik-jha-builds/
