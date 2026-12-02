@@ -1,0 +1,20 @@
+==========================================
+System Information Report
+Name: Kartik Jha | Roll No: N/A
+Date: Wed Dec  2 12:18:12 IST 2026
+==========================================
+
+--- CPU Information ---
+CPU Model: Apple M5
+CPU Cores: 10
+
+--- Memory Usage ---
+Total Memory: 16.00 GB | Free Pages Memory: 187.19 MB
+
+--- Top 3 Processes by CPU ---
+kartikjha        56409  14.6  5.4 2002960272 910704   ??  S    11:54AM   2:20.91 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.89/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --metrics-client-id=226c2dbe-d3ac-4cd4-b6d1-3c0ec45e6691 --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=46 --launch-time-ticks=227213075779 --shared-files --metrics-shmem-handle=1752395122,r,9167599857450385473,8212023123855154114,1572864 --field-trial-handle=1718379636,r,12155632069414508497,11919323845095331482,262144 --variations-seed-version=20261201-170056.638000-production --pseudonymization-salt-handle=1935764596,r,13285837316853059790,16600823202063288565,4 --trace-process-track-uuid=3190709029415796548 --seatbelt-client=97
+root               416   8.8  0.0 488836928   6912   ??  Ss   15Nov26  26:31.27 /usr/libexec/corebrightnessd --launchd
+_windowserver      420   5.2  0.8 490147488 134000   ??  Ss   15Nov26 431:24.85 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+_trustd          30085   4.4  0.1 488846544   9920   ??  Ss   21Nov26   1:44.35 /usr/libexec/trustd
+
+Report generated successfully.
