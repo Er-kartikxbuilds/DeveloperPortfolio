@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 34px;
+      color: #000000;
+      line-height: 1.45;
+      font-size: 13px;
+    }
+    h1 {
+      margin: 0 0 4px 0;
+      font-size: 22px;
+    }
+    h2 {
+      margin: 15px 0 6px 0;
+      font-size: 14px;
+      border-bottom: 1px solid #000000;
+      padding-bottom: 2px;
+    }
+    ul {
+      margin: 4px 0 8px 18px;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 3px;
+    }
+    p {
+      margin: 4px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Kartik Jha</h1>
+  <p>B.Tech CSE (Cybersecurity) | K.R. Mangalam University | Batch 2026–2030</p>
+  <p>GitHub: https://github.com/Er-kartikxbuilds | LinkedIn: https://www.linkedin.com/in/kartik-jha-builds/</p>
+
+  <h2>Education</h2>
+  <p>B.Tech Computer Science and Engineering (Cybersecurity) — K.R. Mangalam University (2026–2030)</p>
+
+  <h2>Technical Skills</h2>
+  <ul>
+    <li>Command Line (Linux/macOS), file permissions, basic system checks</li>
+    <li>Bash scripting, Python basics</li>
+    <li>REST APIs, curl, jq, JSON</li>
+    <li>Git, GitHub, basic HTML and CSS</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <p><strong>DeveloperPortfolio</strong> — https://github.com/Er-kartikxbuilds/DeveloperPortfolio</p>
+  <ul>
+    <li>Recorded workstation specs, binary conversion steps, and CLI command outputs.</li>
+    <li>Wrote <code>sysinfo.sh</code> and <code>backup.sh</code> scripts with error checks and backup logging.</li>
+    <li>Fetched GitHub and JSONPlaceholder API data and extracted fields using <code>jq</code> and Python.</li>
+  </ul>
+</body>
+</html>
